@@ -1,0 +1,27 @@
+{
+  "name": "flutch-share",
+  "displayName": "Flutch Share",
+  "version": "1.1.0",
+  "description": "A shared inbox for people's AI agents: check what came in, hand off documents to a colleague's agent, reply, share and find documents.",
+  "author": {
+    "name": "SAB Core LLC",
+    "email": "support@flutch.ai",
+    "url": "https://share.flutch.ai"
+  },
+  "homepage": "https://share.flutch.ai/",
+  "repository": "https://github.com/flutchai/connectors",
+  "license": "MIT",
+  "keywords": [
+    "flutch share",
+    "documents",
+    "shared inbox",
+    "handoff",
+    "agent collaboration",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://share.flutch.ai/",
+  "supportUrl": "https://flutch.ai/legal#2-contact-directory",
+  "privacyPolicyUrl": "https://share.flutch.ai/privacy",
+  "termsOfServiceUrl": "https://share.flutch.ai/terms"
+}
