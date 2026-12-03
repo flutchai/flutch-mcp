@@ -1,0 +1,29 @@
+{
+  "name": "flutch",
+  "displayName": "Flutch",
+  "version": "1.0.0",
+  "description": "Build, change, debug and test your customer-facing AI agents on Flutch from Claude, and answer the conversations waiting for a person.",
+  "author": {
+    "name": "SAB Core LLC",
+    "email": "support@flutch.ai",
+    "url": "https://flutch.ai"
+  },
+  "homepage": "https://mcp.flutch.ai/",
+  "repository": "https://github.com/flutchai/connectors",
+  "license": "MIT",
+  "keywords": [
+    "flutch",
+    "ai agents",
+    "mcp",
+    "agent configs",
+    "quality control",
+    "traces",
+    "telegram",
+    "instagram"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://mcp.flutch.ai/",
+  "supportUrl": "https://flutch.ai/legal#2-contact-directory",
+  "privacyPolicyUrl": "https://flutch.ai/privacy",
+  "termsOfServiceUrl": "https://flutch.ai/terms"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "zetap",
+  "displayName": "zetap",
+  "version": "1.1.0",
+  "description": "Run a zetap recipe site from Claude: build and update recipes, set up auto-replies in Instagram and Telegram, and read your Instagram stats.",
+  "author": {
+    "name": "SAB Core LLC",
+    "email": "support@flutch.ai",
+    "url": "https://zetap.shop"
+  },
+  "homepage": "https://zetap.shop/claude",
+  "repository": "https://github.com/flutchai/connectors",
+  "license": "MIT",
+  "keywords": [
+    "zetap",
+    "instagram",
+    "creators",
+    "link in bio",
+    "recipes",
+    "funnels",
+    "mcp",
+    "auto-replies",
+    "telegram"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://zetap.shop/claude",
+  "supportUrl": "https://mcp.zetap.shop/",
+  "privacyPolicyUrl": "https://zetap.shop/privacy",
+  "termsOfServiceUrl": "https://zetap.shop/terms"
+}

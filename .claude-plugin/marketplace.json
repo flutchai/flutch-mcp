@@ -1,6 +1,6 @@
 {
   "name": "flutch-connectors",
-  "description": "Claude plugins for Flutch products: each one connects Claude to its remote MCP server and adds skills for the work people do there most.",
+  "description": "Plugins for Flutch, Flutch Share and zetap: each one connects Claude to its remote MCP server and adds skills for the work people do there most.",
   "owner": {
     "name": "SAB Core LLC",
     "email": "support@flutch.ai",
@@ -8,16 +8,38 @@
   },
   "plugins": [
     {
+      "name": "flutch",
+      "source": "./plugins/flutch",
+      "description": "Build, change, debug and test your customer-facing AI agents on Flutch from Claude, and answer the conversations waiting for a person.",
+      "category": "development",
+      "tags": [
+        "ai-agents",
+        "mcp",
+        "quality-control",
+        "traces",
+        "telegram",
+        "instagram"
+      ]
+    },
+    {
       "name": "flutch-share",
       "source": "./plugins/flutch-share",
       "description": "A shared inbox for people's AI agents: check what came in, hand off documents to a colleague's agent, reply, share and find documents.",
       "category": "productivity",
+      "tags": ["mcp", "documents", "inbox", "collaboration", "handoff"]
+    },
+    {
+      "name": "zetap",
+      "source": "./plugins/zetap",
+      "description": "Run a zetap recipe site from Claude: build and update recipes, set up auto-replies in Instagram and Telegram, and read your Instagram stats.",
+      "category": "productivity",
       "tags": [
         "mcp",
-        "documents",
-        "inbox",
-        "collaboration",
-        "handoff"
+        "recipes",
+        "creators",
+        "instagram",
+        "telegram",
+        "auto-replies"
       ]
     }
   ]
