@@ -1,7 +1,7 @@
 {
   "name": "flutch",
   "displayName": "Flutch",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Build, change, debug and test your customer-facing AI agents on Flutch from Claude, and answer the conversations waiting for a person.",
   "author": {
     "name": "SAB Core LLC",

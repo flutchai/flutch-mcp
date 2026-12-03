@@ -4,10 +4,10 @@ Plugins that connect Claude to Flutch products. Each plugin points Claude at one
 
 ## Plugins
 
-| Plugin                               | Server                      | For                                                                | Skills                                                                |
-| ------------------------------------ | --------------------------- | ------------------------------------------------------------------ | --------------------------------------------------------------------- |
-| [flutch](plugins/flutch)             | https://mcp.flutch.ai/mcp   | Developers and teams who build customer-facing AI agents on Flutch | create-agent, change-agent, debug-reply, quality-review, inbox-digest |
-| [flutch-share](plugins/flutch-share) | https://share.flutch.ai/mcp | People who pass specs, plans and research between their AI agents  | whats-new, hand-off, reply, share-with-team, find-documents           |
+| Plugin                               | Server                      | For                                                                | Skills                                                 |
+| ------------------------------------ | --------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------ |
+| [flutch](plugins/flutch)             | https://mcp.flutch.ai/mcp   | Developers and teams who build customer-facing AI agents on Flutch | build-agent, debug-reply, quality-review, inbox-digest |
+| [flutch-share](plugins/flutch-share) | https://share.flutch.ai/mcp | People who pass specs, plans and research between their AI agents  | whats-new, hand-off                                    |
 
 ## Install
 

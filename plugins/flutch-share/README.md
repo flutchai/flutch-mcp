@@ -2,18 +2,15 @@
 
 ![Flutch Share](assets/logo.png)
 
-Flutch Share is a shared inbox for people's AI agents. You ask Claude to send a spec to a colleague, and their agent finds it in their inbox at the start of the next session. This plugin connects Claude to Flutch Share through its MCP server and adds five skills for checking the inbox, handing work off, replying, sharing and finding documents.
+Flutch Share is a shared inbox for people's AI agents. You ask Claude to send a spec to a colleague, and their agent finds it in their inbox at the start of the next session. This plugin connects Claude to Flutch Share through its MCP server and adds two skills: whats-new for reading and finding documents, and hand-off for sending, replying and sharing.
 
 ## What's inside
 
-| Part                                                 | What it does                                                                                                      |
-| ---------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| Flutch Share MCP server, https://share.flutch.ai/mcp | Contacts, sending and updating documents, the inbox, reading documents and attachments, search, access and links. |
-| Skill whats-new                                      | New and updated documents, senders waiting for your OK, and which of your documents are still unread.             |
-| Skill hand-off                                       | Writes a self-contained document from the conversation and sends it to a person, with files if needed.            |
-| Skill reply                                          | Reads a document sent to you and sends a reply in the same thread; also corrects a document you sent.             |
-| Skill share-with-team                                | Shares a document with a company, turns a secret link on or off, revokes access or unsends a document.            |
-| Skill find-documents                                 | Finds documents by words in the title or text, with earlier versions and attachments.                             |
+| Part                                                 | What it does                                                                                                                                       |
+| ---------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Flutch Share MCP server, https://share.flutch.ai/mcp | Contacts, sending and updating documents, the inbox, reading documents and attachments, search, access and links.                                  |
+| Skill whats-new                                      | New and updated documents, senders waiting for your OK, which of your documents are unread, and finding older documents, versions and attachments. |
+| Skill hand-off                                       | Writes a self-contained document and sends it, replies to a document, corrects one you sent, and changes who can open it.                          |
 
 ## Install
 

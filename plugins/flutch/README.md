@@ -2,15 +2,14 @@
 
 ![Flutch](assets/logo.png)
 
-Flutch is the developer platform for customer-facing AI agents. This plugin connects Claude to your Flutch workspace through the Flutch MCP server and adds five skills for the work people do there most: creating an agent, changing it safely, debugging a reply, measuring quality and answering the conversations an agent handed to a person.
+Flutch is the developer platform for customer-facing AI agents. This plugin connects Claude to your Flutch workspace through the Flutch MCP server and adds four skills: build-agent, debug-reply, quality-review and inbox-digest.
 
 ## What's inside
 
 | Part                                         | What it does                                                                                                                                                           |
 | -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Flutch MCP server, https://mcp.flutch.ai/mcp | Agents and their configurations, channel settings, conversations, contacts, funnels, traces, Quality Control, usage and knowledge bases (read only) of your workspace. |
-| Skill create-agent                           | Creates an agent from a goal: graph, model, prompt and tools, an active configuration and the page where its channel is connected.                                     |
-| Skill change-agent                           | Changes the prompt, model or tools through a new configuration and keeps the previous one for rollback.                                                                |
+| Skill build-agent                            | Creates an agent from a goal or changes one through a new configuration, keeping the previous one for rollback.                                                        |
 | Skill debug-reply                            | Finds out why an agent answered the way it did from the conversation and the trace, and proposes a fix.                                                                |
 | Skill quality-review                         | Criteria, an LLM judge, test cases on one or more configurations and scored samples of real conversations.                                                             |
 | Skill inbox-digest                           | Who is waiting for a person, what people ask, which replies failed, and answers that you approve before they go out.                                                   |

@@ -23,7 +23,7 @@ description: "Finds out why a Flutch agent answered the way it did, from the con
 
 - Say what the agent received, what it decided and why, with the evidence: the conversation, the message and the step of the trace.
 - Propose one concrete fix: a line in the prompt, a tool switched on or off, another model or temperature.
-- The fix becomes a new configuration (change-agent skill) only after the user agrees.
+- The fix becomes a new configuration (build-agent skill) only after the user agrees.
 
 ## Notes
 
