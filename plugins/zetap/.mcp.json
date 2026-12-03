@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "zetap": {
-      "type": "http",
-      "url": "https://mcp.zetap.shop/mcp"
-    }
-  }
-}
