@@ -1,23 +1,18 @@
 {
-  "name": "flutch-connectors",
+  "name": "flutch",
   "owner": {
     "name": "Flutch",
     "email": "support@flutch.ai"
   },
   "metadata": {
-    "description": "Plugins for Flutch and Flutch Share: each one connects your agent to its remote MCP server and adds skills for the work people do there most.",
+    "description": "The Flutch plugin with its MCP server and skills.",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "flutch",
       "source": "./plugins/flutch",
-      "description": "Build, change, debug and test your customer-facing AI agents on Flutch, and answer the conversations waiting for a person."
-    },
-    {
-      "name": "flutch-share",
-      "source": "./plugins/flutch-share",
-      "description": "A shared inbox for people's AI agents: check what came in, hand off documents to a colleague's agent, reply, share and find documents."
+      "description": "Build, change, debug and test your customer-facing AI agents on Flutch from Claude, and answer the conversations waiting for a person."
     }
   ]
 }

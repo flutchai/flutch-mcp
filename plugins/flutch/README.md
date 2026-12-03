@@ -19,8 +19,8 @@ Flutch is the developer platform for customer-facing AI agents. This plugin conn
 In Claude Code:
 
 ```
-/plugin marketplace add flutchai/connectors
-/plugin install flutch@flutch-connectors
+/plugin marketplace add flutchai/flutch-mcp
+/plugin install flutch@flutch
 ```
 
 Then type `/mcp`, pick flutch and sign in with the code sent to your email. In Claude on the web and desktop, add Flutch from the Connectors directory. Connect steps for every client, and the live list of tools, are at https://mcp.flutch.ai/.

@@ -1,8 +1,8 @@
 {
-  "name": "flutch-connectors",
-  "description": "Plugins for Flutch and Flutch Share: each one connects Claude to its remote MCP server and adds skills for the work people do there most.",
+  "name": "flutch",
+  "description": "The Flutch plugin: connects your agent to the Flutch MCP server and adds skills for building, debugging and testing customer-facing AI agents.",
   "owner": {
-    "name": "SAB Core LLC",
+    "name": "Flutch",
     "email": "support@flutch.ai",
     "url": "https://flutch.ai"
   },
@@ -19,19 +19,6 @@
         "traces",
         "telegram",
         "instagram"
-      ]
-    },
-    {
-      "name": "flutch-share",
-      "source": "./plugins/flutch-share",
-      "description": "A shared inbox for people's AI agents: check what came in, hand off documents to a colleague's agent, reply, share and find documents.",
-      "category": "productivity",
-      "tags": [
-        "mcp",
-        "documents",
-        "inbox",
-        "collaboration",
-        "handoff"
       ]
     }
   ]

@@ -8,7 +8,7 @@
     "email": "support@flutch.ai"
   },
   "homepage": "https://mcp.flutch.ai/",
-  "repository": "https://github.com/flutchai/connectors",
+  "repository": "https://github.com/flutchai/flutch-mcp",
   "license": "MIT",
   "keywords": [
     "flutch",

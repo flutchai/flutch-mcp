@@ -1,34 +1,37 @@
-# Flutch connectors
+# Flutch MCP server and plugin
 
-Plugins that connect Claude to Flutch products. Each plugin points Claude at one remote MCP server run by SAB Core LLC and adds skills: short instructions that teach Claude the jobs people do there most. A plugin contains a manifest, a `.mcp.json` with one remote server, skills, a README, an icon and a license; nothing runs on your computer.
+![Flutch](plugins/flutch/assets/logo.png)
 
-## Plugins
+Flutch is the developer platform for customer-facing AI agents. This plugin connects Claude to your Flutch workspace through the Flutch MCP server and adds four skills: build-agent, debug-reply, quality-review and inbox-digest.
 
-| Plugin                               | Server                      | For                                                                | Skills                                                 |
-| ------------------------------------ | --------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------ |
-| [flutch](plugins/flutch)             | https://mcp.flutch.ai/mcp   | Developers and teams who build customer-facing AI agents on Flutch | build-agent, debug-reply, quality-review, inbox-digest |
-| [flutch-share](plugins/flutch-share) | https://share.flutch.ai/mcp | People who pass specs, plans and research between their AI agents  | whats-new, hand-off                                    |
+## What's inside
+
+| Part                                         | What it does                                                                                                                                                           |
+| -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Flutch MCP server, https://mcp.flutch.ai/mcp | Agents and their configurations, channel settings, conversations, contacts, funnels, traces, Quality Control, usage and knowledge bases (read only) of your workspace. |
+| Skill build-agent                            | Creates an agent from a goal or changes one through a new configuration, keeping the previous one for rollback.                                                        |
+| Skill debug-reply                            | Finds out why an agent answered the way it did from the conversation and the trace, and proposes a fix.                                                                |
+| Skill quality-review                         | Criteria, an LLM judge, test cases on one or more configurations and scored samples of real conversations.                                                             |
+| Skill inbox-digest                           | Who is waiting for a person, what people ask, which replies failed, and answers that you approve before they go out.                                                   |
 
 ## Install
 
-In Claude Code, add this repository as a marketplace and install the plugin you need:
+In Claude Code:
 
 ```
-/plugin marketplace add flutchai/connectors
-/plugin install flutch@flutch-connectors
-/plugin install flutch-share@flutch-connectors
+/plugin marketplace add flutchai/flutch-mcp
+/plugin install flutch@flutch
 ```
 
-Then type `/mcp`, pick the server and sign in: an email code for Flutch, a Google account for Flutch Share. Each server is a plain remote MCP server, so any MCP client can use it without the plugin; connect steps are at https://mcp.flutch.ai/ and https://share.flutch.ai/.
-
-In Grok Build (formerly Cursor), the same repository works as a plugin marketplace: install the plugins from the directory, or copy a plugin folder to `~/.cursor/plugins/local` and reload. Each plugin's `mcp.json` points at its remote server.
+Then type `/mcp`, pick flutch and sign in with the code sent to your email. In Claude on the web and desktop, add Flutch from the Connectors directory. Connect steps for every client, and the live list of tools, are at https://mcp.flutch.ai/.
 
 ## Sign-in and your data
 
-- You sign in over OAuth 2.1. No plugin asks for keys or tokens; channel tokens for Flutch are typed on a page in your browser.
-- A plugin runs no code on your computer: no hooks, scripts, binaries or local servers. Its only network destination is its own MCP server over HTTPS.
-- Every tool carries a title and a read-only or destructive mark, so the agent can ask you before a change.
-- Privacy and terms: Flutch https://flutch.ai/privacy and https://flutch.ai/terms; Flutch Share https://share.flutch.ai/privacy and https://share.flutch.ai/terms.
+- You sign in with a code sent to your email, over OAuth 2.1. If you are new to Flutch, the first sign-in creates your workspace.
+- The plugin runs no code on your computer: it has no hooks, scripts or local servers. Its skills are instructions for Claude, and Claude sends tool calls to mcp.flutch.ai over HTTPS.
+- Every tool works inside your own workspace. Tools that change data are marked as such, so Claude can ask you before running them.
+- Bot tokens and API keys are typed in the Flutch console, never in the chat.
+- Privacy Policy: https://flutch.ai/privacy. Terms of Use: https://flutch.ai/terms.
 
 ## Support
 

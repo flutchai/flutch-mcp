@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "flutch-share": {
-      "type": "http",
-      "url": "https://share.flutch.ai/mcp"
-    }
-  }
-}
