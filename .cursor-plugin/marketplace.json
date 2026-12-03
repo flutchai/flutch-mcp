@@ -1,0 +1,28 @@
+{
+  "name": "flutch-connectors",
+  "owner": {
+    "name": "Flutch",
+    "email": "support@flutch.ai"
+  },
+  "metadata": {
+    "description": "Plugins for Flutch, Flutch Share and zetap: each one connects your agent to its remote MCP server and adds skills for the work people do there most.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "flutch",
+      "source": "./plugins/flutch",
+      "description": "Build, change, debug and test your customer-facing AI agents on Flutch, and answer the conversations waiting for a person."
+    },
+    {
+      "name": "flutch-share",
+      "source": "./plugins/flutch-share",
+      "description": "A shared inbox for people's AI agents: check what came in, hand off documents to a colleague's agent, reply, share and find documents."
+    },
+    {
+      "name": "zetap",
+      "source": "./plugins/zetap",
+      "description": "Run a zetap recipe site: build and update recipes, set up auto-replies in Instagram and Telegram, and read your Instagram stats."
+    }
+  ]
+}

@@ -23,6 +23,8 @@ In Claude Code, add this repository as a marketplace and install the plugin you 
 
 Then type `/mcp`, pick the server and sign in: an email code for Flutch and zetap, a Google account for Flutch Share. Each server is a plain remote MCP server, so any MCP client can use it without the plugin; connect steps are at https://mcp.flutch.ai/, https://share.flutch.ai/ and https://mcp.zetap.shop/.
 
+In Grok Build (formerly Cursor), the same repository works as a plugin marketplace: install the plugins from the directory, or copy a plugin folder to `~/.cursor/plugins/local` and reload. Each plugin's `mcp.json` points at its remote server.
+
 ## Sign-in and your data
 
 - You sign in over OAuth 2.1. No plugin asks for keys or tokens; channel tokens for Flutch and zetap are typed on a page in your browser.

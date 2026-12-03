@@ -1,0 +1,24 @@
+{
+  "name": "flutch",
+  "displayName": "Flutch",
+  "version": "1.0.0",
+  "description": "Build, change, debug and test your customer-facing AI agents on Flutch, and answer the conversations waiting for a person.",
+  "author": {
+    "name": "Flutch",
+    "email": "support@flutch.ai"
+  },
+  "homepage": "https://mcp.flutch.ai/",
+  "repository": "https://github.com/flutchai/connectors",
+  "license": "MIT",
+  "keywords": [
+    "flutch",
+    "ai agents",
+    "mcp",
+    "agent configs",
+    "quality control",
+    "traces",
+    "telegram",
+    "instagram"
+  ],
+  "logo": "assets/logo.png"
+}

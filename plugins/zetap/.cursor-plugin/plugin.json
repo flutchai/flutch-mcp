@@ -1,0 +1,25 @@
+{
+  "name": "zetap",
+  "displayName": "zetap",
+  "version": "1.1.0",
+  "description": "Run a zetap recipe site: build and update recipes, set up auto-replies in Instagram and Telegram, and read your Instagram stats.",
+  "author": {
+    "name": "Flutch",
+    "email": "support@flutch.ai"
+  },
+  "homepage": "https://zetap.shop/claude",
+  "repository": "https://github.com/flutchai/connectors",
+  "license": "MIT",
+  "keywords": [
+    "zetap",
+    "instagram",
+    "creators",
+    "link in bio",
+    "recipes",
+    "funnels",
+    "mcp",
+    "auto-replies",
+    "telegram"
+  ],
+  "logo": "assets/logo.png"
+}
